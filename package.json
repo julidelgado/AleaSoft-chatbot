@@ -1,0 +1,23 @@
+{
+  "name": "aleasoft-chatbot",
+  "version": "1.0.0",
+  "description": "GenAI chatbot assistant for AleaSoft - University AI Product Design Assignment",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "chatbot",
+    "aleasoft",
+    "ollama",
+    "genai",
+    "mistral"
+  ],
+  "author": "",
+  "license": "MIT"
+}
